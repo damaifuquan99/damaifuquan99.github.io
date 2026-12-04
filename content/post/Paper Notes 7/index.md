@@ -2,18 +2,18 @@
 title: 文献阅读笔记7 | 用标记基因 Lgr5 鉴定小肠与结肠的干细胞
 description: 一个孤儿受体把"干细胞"从一个位置变成了一个细胞 | Identification of stem cells in small intestine and colon by marker gene Lgr5
 slug: lgr5-intestinal-stem-cell-marker
-date: 2026-12-05 00:00:00+0000
-categories:
-    - Paper Notes
-tags:
-    - Lgr5
+date: 2026-12-04 00:00:00+0000
+categories:  
+    - Paper Notes 
+tags:  
+    - Lgr5 
     - Intestinal Stem Cell
-    - Crypt Base Columnar Cell
-    - Lineage Tracing
-    - CreERT2
-    - Wnt Signaling
-    - Academic
-weight: 2
+    - Crypt Base Columnar Cell 
+    - Lineage Tracing 
+    - CreERT2 
+    - Wnt Signaling 
+    - Academic 
+weight: 2 
 ---
 
 # **文献阅读笔记7 | 用标记基因 Lgr5 鉴定小肠与结肠的干细胞**
