@@ -1,6 +1,6 @@
 ---
 title: 文献阅读笔记8 | 无细胞体系里的凋亡启动：dATP 与细胞色素 c
-description: 从正常生长的 HeLa 细胞胞质出发，用一个试管反应重建凋亡程序；分级纯化抓到的 Apaf-2，原来是线粒体膜间隙的细胞色素 c | Induction of Apoptotic Program in Cell-Free Extracts: Requirement for dATP and Cytochrome c
+description: "从正常生长的 HeLa 细胞胞质出发，用一个试管反应重建凋亡程序；分级纯化抓到的 Apaf-2，原来是线粒体膜间隙的细胞色素 c | Induction of Apoptotic Program in Cell-Free Extracts: Requirement for dATP and Cytochrome c"
 slug: cytochrome-c-datp-cell-free-apoptosis
 date: 2026-12-22 00:00:00+0000
 categories:  
